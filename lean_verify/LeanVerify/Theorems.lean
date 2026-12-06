@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms trogon_chroma_indexer_reentrancy_blocked
+#print axioms trogon_chroma_indexer_underpaid_rejected
+#print axioms trogon_chroma_indexer_zero_owner_rejected
+#print axioms trogon_chroma_indexer_mint_preserves_cap
+#print axioms trogon_chroma_indexer_mint_conserves_supply_diff
+end LeanVerify
